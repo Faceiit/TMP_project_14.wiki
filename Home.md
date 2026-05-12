@@ -13,7 +13,7 @@
 4) Проверка того, что ответ пользователя есть цикл заданного графа
 ---
 ## Стурктура GIT:
-![alt](https://drive.google.com/file/d/1oVW3lqNfRgYFVV_Ty05X_Bu66CDzaK7b/view?usp=sharing)
+![alt](https://github.com/Faceiit/TMP_project_14/blob/main/git_branch.png)
 **ответственный за git** - Попов Эльдан
 
 ### Общая архитектура проекта
