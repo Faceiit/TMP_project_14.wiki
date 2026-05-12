@@ -50,10 +50,10 @@
 6. После проверки и стабилизации проекта изменения из `dev` переносятся в `main`.
 ---
 ## Диаграмма классов для сервера:
-![alt](https://github.com/Faceiit/TMP_project_14/blob/main/Диаграмма классов сервера.png)
+![alt](https://github.com/Faceiit/TMP_project_14/blob/main/Diagram_server_classes.png)
 
 ## Диаграмма классов для клиента:
-![alt](https://github.com/Faceiit/TMP_project_14/blob/main/Диаграмма классов клиентов.png)
+![alt](https://github.com/Faceiit/TMP_project_14/blob/main/Diagram_client_classes.png)
 ---
 ## Задачи команды:
 1) "структура git описание и картинка созданы ветки" - выполнил Попов Эльдан
